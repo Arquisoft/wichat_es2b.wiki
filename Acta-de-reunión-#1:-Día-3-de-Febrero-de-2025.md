@@ -1,4 +1,3 @@
-# Acta de reunión: Día 3 de Febrero de 2025
 ## Participantes
 Todos los miembros del equipo participaron.
 
