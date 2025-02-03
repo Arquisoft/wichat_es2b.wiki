@@ -1,9 +1,7 @@
-# Acta de reunión: Día 3 de Febrero de 2025
-## Participantes
-Todos los miembros del equipo participaron.
-
-## Decisiones
-Desarrollar el proyecto inicialmente en JavaScript con Node.js
-Hablando sobre los diferentes lenguajes que podríamos usar.
-No llegamos a ninguna decisión concluyente.
-
+# Participantes
+Contributor | Contact
+-- | -- 
+Leonardo apellido1 apellido2 | <a href="https://github.com/UnioviLCM27">Enlace al perfil de github de Leonardo</a>
+José Martínez de Zuvillaga | <a href="https://github.com/uo294061">Enlace al perfil de github de José</a>
+José Martínez de Zuvillaga | <a href="https://github.com/uo294061">Enlace al perfil de github de José</a>
+José Martínez de Zuvillaga | <a href="https://github.com/uo294061">Enlace al perfil de github de José</a>
