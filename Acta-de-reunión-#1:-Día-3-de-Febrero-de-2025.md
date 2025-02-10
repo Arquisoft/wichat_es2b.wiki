@@ -1,7 +1,3 @@
-Sure! Here's the translation:
-
----
-
 ## Participants 🙋  
 All team members participated.
 
