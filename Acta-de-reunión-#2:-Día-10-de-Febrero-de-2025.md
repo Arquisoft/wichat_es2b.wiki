@@ -1,7 +1,7 @@
 ## Participantes
 Todos los miembros del equipo participaron.
 
-## Decisiones
+## Decisiones 📢
 <ul>
 <li>Decidimos usar la documentación Arc42</li>
 <li>Planteamos los tipos de diagramas UML a usar</li>
