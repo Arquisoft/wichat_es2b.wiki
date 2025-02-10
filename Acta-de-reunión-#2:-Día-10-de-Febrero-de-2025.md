@@ -9,12 +9,12 @@ Todos los miembros del equipo participaron.
 <li>Hemos repartido entre los diferentes miembros del equipo
 las partes de la documentación de Arc42, con la siguiente adjudicación:
   <ul>
-     <li>Punto 1: Daniel y José | <a href="...">Link al issue</a></li>
-     <li>Punto 2: Leonardo y Miguel | <a href="...">Link al issue</a></li>
-     <li>Punto 3: Ignacio y José | <a href="...">Link al issue</a></li>
-     <li>Punto 4: Miguel y Daniel | <a href="...">Link al issue</a></li>
-     <li>Punto 5: Ignacio y Leonardo | <a href="...">Link al issue</a></li>
-     <li>Punto 6: Entre todos | <a href="...">Link al issue</a></li>
+     <li>Punto 1: Daniel y José | <a href="https://github.com/Arquisoft/wichat_es2b/issues/3">Link al issue</a></li>
+     <li>Punto 2: Leonardo y Miguel | <a href="https://github.com/Arquisoft/wichat_es2b/issues/4">Link al issue</a></li>
+     <li>Punto 3: Ignacio y José | <a href="https://github.com/Arquisoft/wichat_es2b/issues/5">Link al issue</a></li>
+     <li>Punto 4: Miguel y Daniel | <a href="https://github.com/Arquisoft/wichat_es2b/issues/6">Link al issue</a></li>
+     <li>Punto 5: Ignacio y Leonardo | <a href="https://github.com/Arquisoft/wichat_es2b/issues/7">Link al issue</a></li>
+     <li>Punto 6: Entre todos | <a href="https://github.com/Arquisoft/wichat_es2b/issues/8">Link al issue</a></li>
      <li>Punto 7: Entre todos | <a href="...">Link al issue</a></li>
      <li>Punto 8: Daniel e Ignacio | <a href="...">Link al issue</a></li>
      <li>Punto 9: Leonardo y Miguel | <a href="...">Link al issue</a></li>
