@@ -20,7 +20,7 @@ Contributor | Contact
     <td><a href="https://github.com/MigFeH">Enlace al perfil de github de Miguel</a></td>
   </tr>
   <tr style="background-color: #2E5077;">
-    <td>Daniel apellido1 apellido2</td>
+    <td>Daniel González Pérez</td>
     <td><a href="https://github.com/danigpt">Enlace al perfil de github de Daniel</a></td>
   </tr>
 </table>
