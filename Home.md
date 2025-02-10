@@ -30,6 +30,6 @@
 
 # Índice de actas
 <ul>
-<li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Acta-de-reunión-%231:-Día-3-de-Febrero-de-2025">📄Acta Nº1 (03/02/2025)</a></li>
-<li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Acta-de-reunión-%232:-Día-10-de-Febrero-de-2025">📄Acta Nº2 (10/02/2025)</a></li>
+<li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Acta-de-reunión-%231:-Día-3-de-Febrero-de-2025">📄Meeting Minutes Nº1 (03/02/2025)</a></li>
+<li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Acta-de-reunión-%232:-Día-10-de-Febrero-de-2025">📄Meeting Minutes Nº2 (10/02/2025)</a></li>
 </ul>
