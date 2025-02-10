@@ -2,8 +2,8 @@
 # Participantes
 <table>
   <tr>
-    <th>Contributor</th>
-    <th>Contact</th>
+    <th>Contributor 👤</th>
+    <th>Contact 📞</th>
   </tr>
   <tr style="background-color: #2E5077;">
     <td>Leonardo Carone Menes</td>
