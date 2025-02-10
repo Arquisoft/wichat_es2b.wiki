@@ -15,9 +15,9 @@ las partes de la documentación de Arc42, con la siguiente adjudicación:
      <li>Punto 4: Miguel y Daniel | <a href="https://github.com/Arquisoft/wichat_es2b/issues/6">Link al issue</a></li>
      <li>Punto 5: Ignacio y Leonardo | <a href="https://github.com/Arquisoft/wichat_es2b/issues/7">Link al issue</a></li>
      <li>Punto 6: Entre todos | <a href="https://github.com/Arquisoft/wichat_es2b/issues/8">Link al issue</a></li>
-     <li>Punto 7: Entre todos | <a href="...">Link al issue</a></li>
-     <li>Punto 8: Daniel e Ignacio | <a href="...">Link al issue</a></li>
-     <li>Punto 9: Leonardo y Miguel | <a href="...">Link al issue</a></li>
+     <li>Punto 7: Entre todos | <a href="https://github.com/Arquisoft/wichat_es2b/issues/9">Link al issue</a></li>
+     <li>Punto 8: Daniel e Ignacio | <a href="https://github.com/Arquisoft/wichat_es2b/issues/10">Link al issue</a></li>
+     <li>Punto 9: Leonardo y Miguel | <a href="https://github.com/Arquisoft/wichat_es2b/issues/11">Link al issue</a></li>
      <li>Punto 10: José e Ignacio | <a href="...">Link al issue</a></li>
      <li>Punto 11: Miguel y Daniel | <a href="...">Link al issue</a></li>
      <li>Punto 12: José y Leonardo | <a href="...">Link al issue</a></li>
