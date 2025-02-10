@@ -1,7 +1,7 @@
 ## Participantes
 Todos los miembros del equipo participaron.
 
-## Decisiones
+## Decisiones 📢
 <ul>
 <li>Desarrollar el proyecto inicialmente en JavaScript con Node.js</li>
 <li>Discutir sobre los diferentes lenguajes que podríamos usar</li>
