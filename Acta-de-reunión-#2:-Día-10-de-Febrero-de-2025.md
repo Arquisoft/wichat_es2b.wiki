@@ -7,9 +7,10 @@ Todos los miembros del equipo participaron.
 <li>Planteamos los tipos de diagramas UML a usar</li>
 <li>Buscamos herramientas para hacer los diagramas (draw.io, LucidChart, ...)</li>
 <li>Hemos repartido entre los dieferntes meimbros del equipo
-las partes de la docuemntación de Arc24, con la siguiente adjudicación:
+las partes de la documentación de Arc42, con la siguiente adjudicación:
   <ul>
      <li>Persona1</li>
   </ul>
+<li>Consultamos la wiki de Arc42 para...</li>
 </li>
 </ul>
