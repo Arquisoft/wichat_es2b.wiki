@@ -1,9 +1,13 @@
-## Participantes 🙋
-Todos los miembros del equipo participaron.
+Sure! Here's the translation:
 
-## Decisiones 📢
-<ul>
-<li>Desarrollar el proyecto inicialmente en JavaScript con Node.js</li>
-<li>Discutir sobre los diferentes lenguajes que podríamos usar</li>
-<li>No llegamos a ninguna decisión concluyente sobre si partir de un proyecto hecho del año pasado o empezar uno desde cero</li>
+---
+
+## Participants 🙋  
+All team members participated.
+
+## Decisions 📢  
+<ul>  
+<li>Develop the project initially in JavaScript with Node.js</li>  
+<li>Discuss different languages we could use</li>  
+<li>We did not come to a conclusive decision on whether to start from last year’s project or begin a new one from scratch</li>  
 </ul>
