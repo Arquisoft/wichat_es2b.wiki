@@ -7,23 +7,23 @@
   </tr>
   <tr>
     <td>Leonardo Carone Menes</td>
-    <td><a href="https://github.com/UnioviLCM27">Enlace al perfil de github de Leonardo</a></td>
+    <td><a href="https://github.com/UnioviLCM27">Leonardo's github profile</a></td>
   </tr>
   <tr>
     <td>José Martínez de Zuvillaga</td>
-    <td><a href="https://github.com/uo294061">Enlace al perfil de github de José</a></td>
+    <td><a href="https://github.com/uo294061">José's github profile</a></td>
   </tr>
   <tr>
     <td>Ignacio Fernández Suárez</td>
-    <td><a href="https://github.com/nack-fs">Enlace al perfil de github de Ignacio</a></td>
+    <td><a href="https://github.com/nack-fs">Ignacio's github profile</a></td>
   </tr>
   <tr>
     <td>Miguel Fernández Huerta</td>
-    <td><a href="https://github.com/MigFeH">Enlace al perfil de github de Miguel</a></td>
+    <td><a href="https://github.com/MigFeH">Miguel's github profile</a></td>
   </tr>
   <tr>
     <td>Daniel González Pérez</td>
-    <td><a href="https://github.com/danigpt">Enlace al perfil de github de Daniel</a></td>
+    <td><a href="https://github.com/danigpt">Daniel's github profile</a></td>
   </tr>
 </table>
 
