@@ -1,8 +1,10 @@
 # Bienvenido a la wiki de wichat_es2b
 # Participantes
-Contributor | Contact
--- | -- 
 <table>
+  <tr>
+    <th>Contributor</th>
+    <th>Contact</th>
+  </tr>
   <tr style="background-color: #2E5077;">
     <td>Leonardo Carone Menes</td>
     <td><a href="https://github.com/UnioviLCM27">Enlace al perfil de github de Leonardo</a></td>
