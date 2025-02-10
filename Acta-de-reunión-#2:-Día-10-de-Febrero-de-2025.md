@@ -3,7 +3,7 @@ Todos los miembros del equipo participaron.
 
 ## Decisiones 📢
 <ul>
-<li>Decidimos usar la documentación Arc42</li>
+<li>Decidimos seguir la plantilla Arc42 para la documentación</li>
 <li>Planteamos los tipos de diagramas UML a usar</li>
 <li>Buscamos herramientas para hacer los diagramas (draw.io, LucidChart, ...)</li>
 <li>Hemos repartido entre los diferentes miembros del equipo
@@ -22,6 +22,6 @@ las partes de la documentación de Arc42, con la siguiente adjudicación:
      <li>Punto 11: Miguel y Daniel | <a href="https://github.com/Arquisoft/wichat_es2b/issues/13">Link al issue</a></li>
      <li>Punto 12: José y Leonardo | <a href="https://github.com/Arquisoft/wichat_es2b/issues/14">Link al issue</a></li>
   </ul>
-<li>Consultamos la wiki de Arc42 para...</li>
+<li>Consultamos la página oficial de la organización <a href="https://arc42.org/overview">ARC42</a></li>
 </li>
 </ul>
