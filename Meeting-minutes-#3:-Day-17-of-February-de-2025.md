@@ -5,6 +5,5 @@ All team members participated.
 <ul>  
      <li>Discutimos sobre el proceso de despliegue de la documentación haciendo uso de docker.</li>
      <li>Investigamos sobre cómo usar Github Actions para automatizar el proceso de despliegue.</li>
-     <li>Desplegamos la documentación</li>
-     <li>xxx</li>
+     <li>Desplegamos la documentación.</li>
 </ul>
