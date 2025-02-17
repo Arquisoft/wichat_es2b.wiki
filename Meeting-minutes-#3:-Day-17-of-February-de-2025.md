@@ -3,7 +3,7 @@ All team members participated.
 
 ## Decisions 📢  
 <ul>  
-     <li>xxx</li>
+     <li>Discutimos sobre el proceso de despliegue de la documentación haciendo uso de docker</li>
      <li>xxx</li>
      <li>xxx</li>
      <li>xxx</li>
