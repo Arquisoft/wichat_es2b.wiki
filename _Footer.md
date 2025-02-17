@@ -1,6 +1,5 @@
-# Index
-## <a href="https://github.com/Arquisoft/wichat_es2b/wiki">🏠Home</a>
-## Meeting minutes
+# <a href="https://github.com/Arquisoft/wichat_es2b/wiki">🏠Home</a>
+# Meeting minutes
 <ul>
     <li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Meeting-minutes-%231:-Day-3-of-February-de-2025">📄Meeting Minutes Nº1 (03/02/2025)</a></li>
     <li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Meeting-minutes-%232:-Day-10-of-February-de-2025">📄Meeting Minutes Nº2 (10/02/2025)</a></li>
