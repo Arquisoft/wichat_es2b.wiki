@@ -3,7 +3,7 @@ All team members participated.
 
 ## Decisions 📢  
 <ul>  
-     <li>Discutimos sobre el proceso de despliegue de la documentación haciendo uso de docker.</li>
-     <li>Investigamos sobre cómo usar Github Actions para automatizar el proceso de despliegue.</li>
-     <li>Desplegamos la documentación.</li>
+     <li>We discussed the deployment process of the documentation using Docker.</li>
+     <li>We researched how to use GitHub Actions to automate the deployment process.</li>
+     <li>We deployed the documentation.</li>
 </ul>
