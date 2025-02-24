@@ -8,7 +8,8 @@ All team members participated.
      <li>The high level requirement were talked about and we agreed to begin working on the application</li>
      <li>We decided to use React for the front end of the application</li>
 </ul>
-###  Prototype Decisions 📢
+
+### Prototype Decisions 📢
 
 We've decided to take this requirement for each of us to divide and make into different issues in order to begin the implementation of the application which we will handle apropiately as a team
 
