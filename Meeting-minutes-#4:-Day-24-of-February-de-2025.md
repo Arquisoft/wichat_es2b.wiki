@@ -10,15 +10,14 @@ All team members participated.
 </ul>
 
 ### Prototype Decisions 📢
-
-We've decided to take this requirement for each of us to divide and make into different issues in order to begin the implementation of the application which we will handle apropiately as a team
+We've decided to take this requirement for each of us to divide and make into different issues in order to begin the implementation of the application which we will handle apropiately as a team.
 
 <ul>  
-     <li>El sistema contará al menos con un frontend web que estará desplegado y el acceso será a través de la Web.</li>
-     <li>Los usuarios podrán registrarse en el sistema y consultar el histórico de su participación en el sistema: número de juegos, preguntas acertadas/falladas, tiempos, etc.</li>
-     <li>Las preguntas serán generadas automáticamente a partir de los datos de Wikidata.</li>
-     <li>Las preguntas deberán responderse en un plazo de tiempo determinado.</li>
-     <li>Cada pregunta tendrá una respuesta correcta y varias respuestas incorrectas o distractoras. Tanto la respuesta correcta como las incorrectas se generarán automáticamente.</li>
-     <li>El sistema permitirá acceder a la información de los usuarios a través de un API.</li>
-     <li>El sistema permitirá acceder a la información de las preguntas generadas a través de un API.</li>
+     <li>The system will have at least a web frontend that will be deployed, and access will be through the web.</li>  
+     <li>Users will be able to register in the system and view the history of their participation in the system: number of games, correct/incorrect questions, times, etc.</li>  
+     <li>Questions will be generated automatically from Wikidata data.</li>  
+     <li>Questions must be answered within a set time limit.</li>  
+     <li>Each question will have one correct answer and several incorrect or distractor answers. Both the correct and incorrect answers will be generated automatically.</li>  
+     <li>The system will allow access to user information via an API.</li>  
+     <li>The system will allow access to information about the generated questions via an API.</li>  
 </ul>
