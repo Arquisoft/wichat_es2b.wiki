@@ -3,15 +3,8 @@ All team members participated.
 
 ## Decisions 📢  
 <ul>  
-     <li>...</li>
-     <li>...</li>
-     <li>...</li>
+     <li>Wikidata generation must be made through react like everything else</li>
+     <li>Login and Signin should be made for the next class</li>
+     <li>Learn react and MUI (Material UI)</li>
 </ul>
 
-### Prototype Decisions 🛠️
-We've decided to take this requirement for each of us to divide and make into different issues in order to begin the implementation of the application which we will handle apropiately as a team.
-
-<ul>  
-     <li>....</li>  
-     <li>...</li>
-</ul>
