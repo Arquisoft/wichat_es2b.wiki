@@ -20,7 +20,6 @@ All team members participated.
      <li>Point 10: José and Ignacio || <a href="https://github.com/Arquisoft/wichat_es2b/issues/12">Issue link</a>.</li>
      <li>Point 11: Miguel and Daniel || <a href="https://github.com/Arquisoft/wichat_es2b/issues/13">Issue link</a>.</li>
      <li>Point 12: José and Leonardo || <a href="https://github.com/Arquisoft/wichat_es2b/issues/14">Issue link</a>.</li>
-  </ul>
+  </ul> </li>
 <li>We consulted the official organization page <a href="https://arc42.org/overview">ARC42</a>.</li>
-</li>
 </ul>
