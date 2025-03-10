@@ -3,8 +3,11 @@ All team members participated.
 
 ## Decisions 📢  
 <ul>  
-     <li>Wikidata generation must be made through react like everything else</li>
-     <li>Login and Signin should be made for the next class</li>
-     <li>Learn react and MUI (Material UI)</li>
-<li>Two user cases will be assigned to each member of the team</li>
+     <li></li>
+</ul>
+
+## Actions 🏃‍♂️ 
+<ul>  
+     <li>We are checking the logic extracted to React modules</li>
+     <li>Testing the database</li>
 </ul>
