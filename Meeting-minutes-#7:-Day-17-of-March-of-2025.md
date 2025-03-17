@@ -9,6 +9,7 @@ All team members participated.
 	<li>Jose and Daniel will do the following front-end functionalities:</li>
 		<ol>
 			<li>Navbar with options of menu, login, logout, change account, etc</li>
+<li>LLM full integration in the game</li>
 		</ol>
 	<li>Leonardo will implement the following functionalities:</li>
 		<ol>
