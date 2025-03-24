@@ -7,7 +7,7 @@ All team members participated.
      <li>Hablamos de las pruebas de aceptación y de comportamiento</li>
      <li>Las pruebas van en la carpeta e2e de webapp</li>
      <li>Cada uno hace uno de los tests</li>
-     <li>...</li>
+     <li>Hablamos del uso de Swagger y OpenAPI para hacer la documentacion de las REST APIs</li>
      <li>...</li>
      <li>...</li>
 </ul>
