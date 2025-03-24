@@ -13,8 +13,3 @@ All team members participated.
      <li>Documentar cada microservicio con Swagger</li>
      <li>Abandona barco</li>
 </ul>
-
-## Actions 🏃‍♂️ 
-<ul>  
-     <li>...</li>
-</ul>
