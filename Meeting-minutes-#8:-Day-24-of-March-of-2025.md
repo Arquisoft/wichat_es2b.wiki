@@ -5,6 +5,9 @@ All team members participated.
 ## Decisions 📢  
 <ul>  
      <li>Hablamos de las pruebas de aceptación y de comportamiento</li>
+     <li>Las pruebas van en la carpeta e2e de webapp</li>
+     <li>Cada uno hace uno de los tests</li>
+     <li>...</li>
      <li>...</li>
      <li>...</li>
 </ul>
