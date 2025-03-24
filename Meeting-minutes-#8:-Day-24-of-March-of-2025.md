@@ -11,6 +11,7 @@ All team members participated.
      <li>Hablamos de la herramienta para hacer peticiones rest PostMan</li>
      <li>Hablamos de OpenAPI</li>
      <li>Documentar cada microservicio con Swagger</li>
+     <li>Abandona barco</li>
 </ul>
 
 ## Actions 🏃‍♂️ 
