@@ -9,8 +9,8 @@ All team members participated.
      <li>Cada uno hace uno de los tests</li>
      <li>Hablamos del uso de Swagger y OpenAPI para hacer la documentacion de las REST APIs</li>
      <li>Hablamos de la herramienta para hacer peticiones rest PostMan</li>
-     <li>...</li>
-     <li>...</li>
+     <li>Hablamos de OpenAPI</li>
+     <li>Documentar cada microservicio con Swagger</li>
      <li>...</li>
      <li>...</li>
      <li>...</li>
