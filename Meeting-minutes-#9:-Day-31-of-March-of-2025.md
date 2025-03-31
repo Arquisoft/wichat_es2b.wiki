@@ -4,9 +4,9 @@ All team members participated - sans our lost sheep.
 
 ## Decisions 📢  
 <ul>  
-     <li>Test con Gatling</li>  
-     <li></li>  
-     <li></li>  
+     <li>Tests con Gatling</li>  
+     <li>Behavour Driven Development</li>  
+     <li>Prueba de despliegue (Gratuito Oracle)</li>  
      <li></li>  
      <li></li>  
      <li></li>  
