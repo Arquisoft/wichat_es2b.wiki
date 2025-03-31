@@ -9,4 +9,5 @@
 <li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Meeting-minutes-%236:-Day-10-of-March-of-2025">📄Meeting Minutes Nº6 (10/03/2025)</a></li>
 <li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Meeting-minutes-%237:-Day-17-of-March-of-2025">📄Meeting Minutes Nº7 (17/03/2025)</a></li>
 <li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Meeting-minutes-%238:-Day-24-of-March-of-2025">📄Meeting Minutes Nº8 (24/03/2025)</a></li>
+<li><a href="https://github.com/Arquisoft/wichat_es2b/wiki/Meeting-minutes-%239:-Day-31-of-March-of-2025">📄Meeting Minutes Nº9 (31/03/2025)</a></li>
 </ul>
