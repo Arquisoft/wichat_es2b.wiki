@@ -8,6 +8,6 @@ All team members participated - sans our lost sheep.
      <li>Behavour Driven Development</li>  
      <li>Prueba de despliegue (Gratuito Oracle)</li>  
      <li>Si Oracle no funciona, se hará con Azure</li>  
-     <li></li>  
-     <li></li>  
+     <li>Decidimos trabajar para tener todo terminado para la semana siguiente</li>  
+       
 </ul>  
