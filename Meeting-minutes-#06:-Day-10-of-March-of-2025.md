@@ -3,10 +3,10 @@ All team members participated.
 
 ## Decisions 📢  
 <ul>  
-     <li>Dani y José: encargados de LLM</li>
-     <li>Leonardo: componentes UI</li>
-     <li>Miguel: lógica (tiempo)</li>
-     <li>Ignacio: estadísticas bd elementos UI para home </li>
+     <li>Dani and José: in charge of LLM</li>
+     <li>Leonardo: UI components</li>
+     <li>Miguel: back-end (timing)</li>
+     <li>Ignacio: database statistics and UI elements for home</li>
 </ul>
 
 ## Actions 🏃‍♂️ 
