@@ -4,5 +4,6 @@ All team members participated.
 
 ## Decisions 📢  
 <ul>  
-     <li>Decidimos realizar las pruebas de carga para la próxima reunión.</li>
+     <li>Perform load testing for the upcoming meeting.</li>
+     <li>Refine application details.</li>
 </ul> 
