@@ -1,4 +1,3 @@
-# Welcome to the wichat_es2b's wiki!
 ## Members
 <table>
   <tr>
